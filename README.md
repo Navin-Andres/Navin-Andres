@@ -45,21 +45,23 @@ Soy estudiante de Ingeniería de Sistemas con materias culminadas, orientado a l
 
 ## 🚀 Proyectos de Analítica de Datos
 
-### 📊 1. Análisis de ventas con Python
+### 📈 1. Análisis de Ventas de un Supermercado | Power BI  
+
+Dashboard de análisis de datos enfocado en explorar el comportamiento de las ventas de un supermercado mediante Power BI.
+
+**Herramientas:** Power BI, Power Query, DAX y Excel.
+
+🔗 [Ver proyecto](https://github.com/Navin-Andres/analisis-ventas-supermercados)
+
+
+### 📊 2. Analisis multivariado ventas con Python
 
 Análisis exploratorio de datos comerciales para identificar tendencias, comportamiento de ventas, productos destacados y oportunidades de mejora.
 
 **Herramientas:** Python, Pandas, Matplotlib y Google Colab.
 
-🔗 [Ver proyecto](https://github.com/Navin-Andres/REPOSITORIO-VENTAS)
+🔗 [Ver proyecto]([https://github.com/Navin-Andres/REPOSITORIO-VENTAS](https://github.com/Navin-Andres/analisis-multivariado-ventas-retail)) 
 
-### 📈 2. Dashboard de inventario TI – Power BI
-
-Dashboard interactivo para analizar el inventario tecnológico, controlar existencias, identificar categorías y detectar productos críticos.
-
-**Herramientas:** Power BI, Power Query, DAX y Excel.
-
-🔗 [Ver proyecto](https://github.com/Navin-Andres/REPOSITORIO-INVENTARIO)
 
 ### 🛡️ 3. Análisis y visualización de amenazas – Power BI
 
@@ -67,7 +69,7 @@ Proyecto de análisis de datos orientado a la identificación y visualización d
 
 **Herramientas:** Power BI, Power Query, DAX y Excel.
 
-🔗 [Ver proyecto](https://github.com/Navin-Andres/REPOSITORIO-AMENAZAS)
+🔗 [Ver proyecto]([https://github.com/Navin-Andres/REPOSITORIO-AMENAZAS](https://github.com/Navin-Andres/Deteccion-de-amenazas-Power-BI))
 
 ---
 
