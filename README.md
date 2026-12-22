@@ -14,7 +14,7 @@
 
 ## 👨‍💻 Acerca de mí
 
-Soy estudiante de Ingeniería de Sistemas con materias culminadas, orientado a la Analítica de Datos y Business Intelligence. Tengo conocimientos en limpieza, transformación, análisis y visualización de datos utilizando Power BI, SQL y Python. Me interesa desarrollar soluciones basadas en datos, crear dashboards e indicadores que faciliten la toma de decisiones y aporten valor a las organizaciones.
+Soy egresado de Ingeniería de Sistemas, orientado a la Analítica de Datos y Business Intelligence. Tengo conocimientos en limpieza, transformación, análisis y visualización de datos utilizando Power BI, SQL y Python. Me interesa desarrollar soluciones basadas en datos, crear dashboards e indicadores que faciliten la toma de decisiones y aporten valor a las organizaciones.
 
 ---
 
