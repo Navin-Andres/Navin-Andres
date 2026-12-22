@@ -54,7 +54,7 @@ Dashboard de análisis de datos enfocado en explorar el comportamiento de las ve
 🔗 [Ver proyecto](https://github.com/Navin-Andres/analisis-ventas-supermercados)
 
 
-### 📊 2. Analisis multivariado ventas con Python
+### 📊 2. Análisis Multivariado de Ventas Minoristas con Python
 
 Análisis exploratorio de datos comerciales para identificar tendencias, comportamiento de ventas, productos destacados y oportunidades de mejora.
 
