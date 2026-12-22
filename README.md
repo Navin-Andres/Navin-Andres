@@ -47,7 +47,7 @@ Soy estudiante de Ingeniería de Sistemas con materias culminadas, orientado a l
 
 ### 📈 1. Análisis de Ventas de un Supermercado | Power BI  
 
-Dashboard de análisis de datos enfocado en explorar el comportamiento de las ventas de un supermercado mediante Power BI.
+Dashboard de análisis de datos  comerciales para identificar tendencias, comportamiento de ventas, productos destacados y oportunidades de mejora.
 
 **Herramientas:** Power BI, Power Query, DAX y Excel.
 
@@ -56,7 +56,7 @@ Dashboard de análisis de datos enfocado en explorar el comportamiento de las ve
 
 ### 📊 2. Análisis Multivariado de Ventas Minoristas con Python
 
-Análisis exploratorio de datos comerciales para identificar tendencias, comportamiento de ventas, productos destacados y oportunidades de mejora.
+Analisis exploratorio de datos permitiendo identificar diferentes factores con el comportamiento de ventas entre ellos se encuentran las promociones, los días festivos, los meses del año y las diferencias entre las tiendas. De esta manera, se tiene en comprender mejor qué factores pueden estar relacionados con el comportamiento de las ventas.
 
 **Herramientas:** Python, Pandas, Matplotlib y Google Colab.
 
