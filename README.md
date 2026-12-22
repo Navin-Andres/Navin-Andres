@@ -60,7 +60,7 @@ Análisis exploratorio de datos comerciales para identificar tendencias, comport
 
 **Herramientas:** Python, Pandas, Matplotlib y Google Colab.
 
-🔗 [Ver proyecto]([https://github.com/Navin-Andres/REPOSITORIO-VENTAS](https://github.com/Navin-Andres/analisis-multivariado-ventas-retail)) 
+🔗 [Ver proyecto](https://github.com/Navin-Andres/analisis-multivariado-ventas-retail) 
 
 
 ### 🛡️ 3. Análisis y visualización de amenazas – Power BI
@@ -69,7 +69,7 @@ Proyecto de análisis de datos orientado a la identificación y visualización d
 
 **Herramientas:** Power BI, Power Query, DAX y Excel.
 
-🔗 [Ver proyecto]([https://github.com/Navin-Andres/REPOSITORIO-AMENAZAS](https://github.com/Navin-Andres/Deteccion-de-amenazas-Power-BI))
+🔗 [Ver proyecto](https://github.com/Navin-Andres/Deteccion-de-amenazas-Power-BI)
 
 ---
 
