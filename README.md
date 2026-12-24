@@ -54,7 +54,16 @@ Dashboard de análisis de datos  comerciales para identificar tendencias, compor
 🔗 [Ver proyecto](https://github.com/Navin-Andres/analisis-ventas-supermercados)
 
 
-### 📊 2. Análisis Multivariado de Ventas Minoristas con Python
+### 🛡️ 2. Analisis de Inventarios Hardware con Power BI 
+
+Proyecto de análisis inventarios de Hardware permitiendo monitorear las cantidades de equipos, areas de empresas, marca y modelo de Hardware y los precios totales unitarios. Con el informe realizado se permitio en el comportamiento de estados de los equipos activos de Hardware y Software en cada area de la empresas.
+
+**Herramientas:** Power BI, Power Query, y Excel.
+
+🔗 [Ver proyecto](https://github.com/Navin-Andres/Analisis-inventarios-hardware)
+
+
+### 📊 3. Análisis Multivariado de Ventas Minoristas con Python
 
 Analisis exploratorio de datos permitiendo identificar diferentes factores con el comportamiento de ventas entre ellos se encuentran las promociones, los días festivos, los meses del año y las diferencias entre las tiendas. De esta manera, se tiene en comprender mejor qué factores pueden estar relacionados con el comportamiento de las ventas.
 
@@ -63,13 +72,6 @@ Analisis exploratorio de datos permitiendo identificar diferentes factores con e
 🔗 [Ver proyecto](https://github.com/Navin-Andres/analisis-multivariado-ventas-retail) 
 
 
-### 🛡️ 3. Análisis y visualización de amenazas – Power BI
-
-Proyecto de análisis de datos orientado a la identificación y visualización de amenazas mediante procesos de limpieza, transformación y construcción de indicadores.
-
-**Herramientas:** Power BI, Power Query, DAX y Excel.
-
-🔗 [Ver proyecto](https://github.com/Navin-Andres/Deteccion-de-amenazas-Power-BI)
 
 ---
 
