@@ -47,37 +47,37 @@ Soy egresado de Ingeniería de Sistemas, orientado a la Analítica de Datos y Bu
 
 ## 🚀 Proyectos de Analítica de Datos
 
-### 📈 1. Análisis de Ventas de un Supermercado | Power BI  
-
-Dashboard de análisis de datos  comerciales para identificar tendencias, comportamiento de ventas, productos destacados y oportunidades de mejora.
-
-**Herramientas:** Power BI, Power Query, DAX y Excel.
-
-🔗 [Ver proyecto](https://github.com/Navin-Andres/analisis-ventas-supermercados)
-
-
-### 🛡️ 2. Analisis de Inventarios Hardware con Power BI 
-
-Proyecto de análisis inventarios de Hardware permitiendo monitorear las cantidades de equipos, areas de empresas, marca y modelo de Hardware y los precios totales unitarios. Con el informe realizado se permitio en el comportamiento de estados de los equipos activos de Hardware y Software en cada area de la empresas.
-
-**Herramientas:** Power BI, Power Query, y Excel.
-
-🔗 [Ver proyecto](https://github.com/Navin-Andres/Analisis-inventarios-hardware)
-
-
-### 📊 3. Análisis Multivariado de Ventas Minoristas con Python
-
-Analisis exploratorio de datos permitiendo identificar diferentes factores con el comportamiento de ventas entre ellos se encuentran las promociones, los días festivos, los meses del año y las diferencias entre las tiendas. De esta manera, se tiene en comprender mejor qué factores pueden estar relacionados con el comportamiento de las ventas.
-
-**Herramientas:** Python, Pandas, Matplotlib y Google Colab.
-
-🔗 [Ver proyecto](https://github.com/Navin-Andres/analisis-multivariado-ventas-retail) 
-
-
-
----
-
-<div align="center">
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Navin-Andres/analisis-ventas-supermercados">
+        <img src="assets/ventas.png" alt="Dashboard de ventas de supermercado" width="100%">
+      </a>
+      <h3>📈 Ventas de un Supermercado</h3>
+      <p>Dashboard de datos comerciales para identificar tendencias, productos destacados y oportunidades de mejora.</p>
+      <p><b>Herramientas:</b> Power BI, Power Query, DAX y Excel.</p>
+      <p>🔗 <a href="https://github.com/Navin-Andres/analisis-ventas-supermercados">Ver proyecto</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Navin-Andres/Analisis-inventarios-hardware">
+        <img src="assets/inventario.png" alt="Dashboard de inventario de hardware" width="100%">
+      </a>
+      <h3>🛡️ Inventario de Hardware</h3>
+      <p>Informe para monitorear cantidades, áreas, marcas, modelos, precios y el estado de los equipos de cada área.</p>
+      <p><b>Herramientas:</b> Power BI, Power Query y Excel.</p>
+      <p>🔗 <a href="https://github.com/Navin-Andres/Analisis-inventarios-hardware">Ver proyecto</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Navin-Andres/analisis-multivariado-ventas-retail">
+        <img src="assets/retail.png" alt="Análisis de ventas minoristas con Python" width="100%">
+      </a>
+      <h3>📊 Ventas Minoristas con Python</h3>
+      <p>Análisis exploratorio de la relación entre las ventas y las promociones, festivos, meses y tiendas.</p>
+      <p><b>Herramientas:</b> Python, Pandas, Matplotlib y Google Colab.</p>
+      <p>🔗 <a href="https://github.com/Navin-Andres/analisis-multivariado-ventas-retail">Ver proyecto</a></p>
+    </td>
+  </tr>
+</table>
 
 **📊 Analítica de Datos | Business Intelligence | Visualización de Datos**
 
