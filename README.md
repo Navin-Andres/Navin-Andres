@@ -91,8 +91,4 @@ Soy egresado de Ingeniería de Sistemas, orientado a la Analítica de Datos y Bu
   </tr>
 </table>
 
-**📊 Analítica de Datos | Business Intelligence | Visualización de Datos**
-
-*Interesado en convertir datos en conocimiento y conocimiento en decisiones.*
-
 </div>
